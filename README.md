@@ -3,19 +3,19 @@
 Автоматический сбор и проверка VPN-конфигов по белым спискам и скорости.
 Обновление подписок выполняется автоматически каждые 3 часа.
 
-- Последнее обновление: **2026-12-02 10:11:44**
+- Последнее обновление: **2026-12-02 13:16:09**
 - Всего конфигов: **100000**
-- Активных серверов: **71**
+- Активных серверов: **55**
 
 ## 📡 Основные подписки
 
 | Категория | Конфигов | Средний пинг | Ссылка (.txt) | Base64 формат (для клиентов) | Папка |
 |---|---|---|---|---|---|
-| `all` | 71 | 1469 мс | [all.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all.txt) ([просмотр](https://github.com/h84509253-netizen/vpnparser/blob/main/all.txt)) | [all_base64.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt) | [`all/`](https://github.com/h84509253-netizen/vpnparser/blob/main/all) |
-| `stable` | 69 | 1474 мс | [stable.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/stable.txt) ([просмотр](https://github.com/h84509253-netizen/vpnparser/blob/main/stable.txt)) | [stable_base64.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/stable_base64.txt) | — |
-| `speed` | 71 | 1469 мс | [speed.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/speed.txt) ([просмотр](https://github.com/h84509253-netizen/vpnparser/blob/main/speed.txt)) | [speed_base64.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/speed_base64.txt) | [`speed/`](https://github.com/h84509253-netizen/vpnparser/blob/main/speed) |
-| `good` | 24 | 521 мс | [good.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/good.txt) ([просмотр](https://github.com/h84509253-netizen/vpnparser/blob/main/good.txt)) | [good_base64.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/good_base64.txt) | [`good/`](https://github.com/h84509253-netizen/vpnparser/blob/main/good) |
-| `white` | 9 | 1165 мс | [white.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/white.txt) ([просмотр](https://github.com/h84509253-netizen/vpnparser/blob/main/white.txt)) | [white_base64.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/white_base64.txt) | [`white/`](https://github.com/h84509253-netizen/vpnparser/blob/main/white) |
+| `all` | 55 | 1716 мс | [all.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all.txt) ([просмотр](https://github.com/h84509253-netizen/vpnparser/blob/main/all.txt)) | [all_base64.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/all_base64.txt) | [`all/`](https://github.com/h84509253-netizen/vpnparser/blob/main/all) |
+| `stable` | 47 | 1746 мс | [stable.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/stable.txt) ([просмотр](https://github.com/h84509253-netizen/vpnparser/blob/main/stable.txt)) | [stable_base64.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/stable_base64.txt) | — |
+| `speed` | 55 | 1716 мс | [speed.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/speed.txt) ([просмотр](https://github.com/h84509253-netizen/vpnparser/blob/main/speed.txt)) | [speed_base64.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/speed_base64.txt) | [`speed/`](https://github.com/h84509253-netizen/vpnparser/blob/main/speed) |
+| `good` | 13 | 471 мс | [good.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/good.txt) ([просмотр](https://github.com/h84509253-netizen/vpnparser/blob/main/good.txt)) | [good_base64.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/good_base64.txt) | [`good/`](https://github.com/h84509253-netizen/vpnparser/blob/main/good) |
+| `white` | 6 | 594 мс | [white.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/white.txt) ([просмотр](https://github.com/h84509253-netizen/vpnparser/blob/main/white.txt)) | [white_base64.txt](https://raw.githubusercontent.com/h84509253-netizen/vpnparser/main/white_base64.txt) | [`white/`](https://github.com/h84509253-netizen/vpnparser/blob/main/white) |
 
 ## 🔌 Подписки по протоколам (`protocols/`)
 
