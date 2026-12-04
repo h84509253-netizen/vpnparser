@@ -1,25 +1,22 @@
 {
-  "checked_at": "2026-12-04 16:16:42",
+  "checked_at": "2026-12-04 19:13:02",
   "total": 100000,
   "working": 25,
   "by_protocol": {
     "vless": 15,
-    "ss": 5,
-    "vmess": 2,
+    "ss": 6,
+    "trojan": 1,
     "hy2": 2,
-    "trojan": 1
+    "vmess": 1
   },
   "by_country": {
-    "Россия": 9,
-    "Великобритания": 3,
-    "Германия": 2,
-    "Нидерланды": 2,
-    "ЮАР": 2,
+    "Россия": 12,
+    "Великобритания": 5,
     "США": 2,
-    "Эстония": 1,
+    "ЮАР": 2,
     "Китай": 1,
+    "Швеция": 1,
     "Гонконг": 1,
-    "Япония": 1,
     "Нигер": 1
   },
   "variants": {
@@ -27,85 +24,83 @@
       "count": 25,
       "by_protocol": {
         "vless": 15,
-        "ss": 5,
-        "vmess": 2,
+        "ss": 6,
+        "trojan": 1,
         "hy2": 2,
-        "trojan": 1
+        "vmess": 1
       },
-      "avg_latency_ms": 1919.0
+      "avg_latency_ms": 1480.2
     },
     "stable": {
       "count": 23,
       "by_protocol": {
         "vless": 15,
-        "ss": 5,
-        "vmess": 2,
-        "trojan": 1
+        "ss": 6,
+        "trojan": 1,
+        "vmess": 1
       },
-      "avg_latency_ms": 1987.7
+      "avg_latency_ms": 1482.0
     },
     "speed": {
       "count": 25,
       "by_protocol": {
         "vless": 15,
-        "ss": 5,
-        "vmess": 2,
+        "ss": 6,
+        "trojan": 1,
         "hy2": 2,
-        "trojan": 1
-      },
-      "avg_latency_ms": 1919.0
-    },
-    "good": {
-      "count": 10,
-      "by_protocol": {
-        "vless": 6,
-        "ss": 3,
         "vmess": 1
       },
-      "avg_latency_ms": 350.9
+      "avg_latency_ms": 1480.2
+    },
+    "good": {
+      "count": 8,
+      "by_protocol": {
+        "vless": 8
+      },
+      "avg_latency_ms": 389.1
     },
     "vless": {
       "count": 15,
       "by_protocol": {
         "vless": 15
       },
-      "avg_latency_ms": 2449.6
+      "avg_latency_ms": 1719.2
     },
     "vmess": {
-      "count": 2,
+      "count": 1,
       "by_protocol": {
-        "vmess": 2
+        "vmess": 1
       },
-      "avg_latency_ms": 1193.4
+      "avg_latency_ms": 1778.9
     },
     "ss": {
-      "count": 5,
+      "count": 6,
       "by_protocol": {
-        "ss": 5
+        "ss": 6
       },
-      "avg_latency_ms": 1089.9
+      "avg_latency_ms": 932.6
     },
     "trojan": {
       "count": 1,
       "by_protocol": {
         "trojan": 1
       },
-      "avg_latency_ms": 1135.4
+      "avg_latency_ms": 923.7
     },
     "hy2": {
       "count": 2,
       "by_protocol": {
         "hy2": 2
       },
-      "avg_latency_ms": 1130.0
+      "avg_latency_ms": 1459.0
     },
     "white": {
       "count": 2,
       "by_protocol": {
         "vless": 2
       },
-      "avg_latency_ms": 583.4
+      "avg_latency_ms": 446.0
     }
   },
-  "uploaded_at": "2026-12-04 16:16:43"
+  "uploaded_at": "2026-12-04 19:13:03"
 }
